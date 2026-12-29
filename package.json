@@ -1,0 +1,57 @@
+{
+  "name": "gojo-optimizer",
+  "version": "2.0.0",
+  "description": "GOJO OPTIMIZER — Ultimate 2000-Tweak PC Performance, RAM Clean, Network & Gaming FPS Booster by OPTO MASTER DEV KUMAR",
+  "main": "main.js",
+  "author": "OPTO MASTER DEV KUMAR",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "generate-tweaks": "python3 scripts/generate_tweaks.py",
+    "build": "electron-builder --win --x64",
+    "build:portable": "electron-builder --win portable --x64"
+  },
+  "build": {
+    "appId": "com.optomaster.gojooptimizer",
+    "productName": "GOJO OPTIMIZER",
+    "copyright": "Copyright © 2026 OPTO MASTER DEV KUMAR",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "requestedExecutionLevel": "requireAdministrator",
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        },
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "GOJO-OPTIMIZER-v2.0-Portable.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "GOJO-OPTIMIZER-v2.0-Setup.exe",
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico",
+      "shortcutName": "GOJO OPTIMIZER"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  }
+}
