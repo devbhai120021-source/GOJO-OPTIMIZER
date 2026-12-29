@@ -3,28 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OPTO MASTER — GOJO OPTIMIZER</title>
-  <meta name="description" content="GOJO OPTIMIZER — 2000 Deep PC, RAM, Network & Gaming FPS Tweaks developed by OPTO MASTER DEV KUMAR" />
+  <title>OPTO MASTER — GOJO OPTIMIZER v3.0 (5000 REAL TWEAKS)</title>
+  <meta name="description" content="GOJO OPTIMIZER v3.0 — 5,000 Real Working Deep PC, RAM, Network, CPU, GPU & Gaming FPS Settings developed by OPTO MASTER DEV KUMAR" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Custom Ambient Canvas -->
+  <!-- 3D Projected Ambient Grid + Limitless Particle Canvas -->
   <canvas id="bgCanvas" aria-hidden="true"></canvas>
 
-  <!-- Frameless Top Bar (always says OPTO MASTER) -->
+  <!-- Frameless Top Bar (always displays OPTO MASTER) -->
   <header class="titlebar" id="titlebar">
     <div class="titlebar-brand">
       <img src="icon.png" alt="GOJO OPTIMIZER Icon" class="tb-logo" />
       <div class="tb-text">
         <span class="tb-master">OPTO MASTER</span>
-        <span class="tb-sub">GOJO OPTIMIZER v2.0</span>
+        <span class="tb-sub">GOJO OPTIMIZER v3.0 BEAST</span>
       </div>
-      <span class="tb-badge" id="envBadge">2000 TWEAKS</span>
+      <span class="tb-badge" id="envBadge">5000 REAL TWEAKS</span>
     </div>
 
     <div class="titlebar-center">
       <span class="pulse-dot"></span>
-      <span id="statusBanner">LIMITLESS ENGINE READY</span>
+      <span id="statusBanner">INFINITE VOID ENGINE v3.0 • 0 FAKE</span>
     </div>
 
     <div class="titlebar-controls">
@@ -41,18 +41,19 @@
     </div>
   </header>
 
-  <!-- ==================== LOGIN GATE ==================== -->
+  <!-- ==================== 3D LOGIN GATE ==================== -->
   <main class="login-screen" id="loginScreen">
-    <div class="login-card tilt-card" id="loginCard" data-tilt="12">
+    <div class="login-card tilt-card" id="loginCard" data-tilt="14">
       <div class="tilt-glare"></div>
       <div class="login-emblem-wrap">
         <div class="emblem-ring ring-outer"></div>
+        <div class="emblem-ring ring-mid"></div>
         <div class="emblem-ring ring-inner"></div>
         <img src="icon.png" alt="GOJO OPTIMIZER" class="login-emblem" />
       </div>
-      <p class="login-kicker">OPTO MASTER ACCESS GATE</p>
+      <p class="login-kicker">OPTO MASTER • ACCESS GATE v3.0</p>
       <h1 class="login-title">GOJO OPTIMIZER</h1>
-      <p class="login-desc">Ultimate 2000-Setting PC Performance, RAM Clean, Network &amp; Gaming FPS Suite</p>
+      <p class="login-desc">5,000 Real Working Deep PC, RAM, Network, CPU, GPU &amp; Gaming FPS Settings — Zero Fake Tweaks</p>
 
       <form id="loginForm" class="login-form" autocomplete="off">
         <div class="field-group">
@@ -68,7 +69,7 @@
         </div>
         <p class="login-error" id="loginError" role="alert"></p>
         <button type="submit" class="btn-limitless login-submit" id="loginSubmitBtn">
-          <span>UNLOCK OPTIMIZER</span>
+          <span>ENTER LIMITLESS PANEL</span>
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </button>
       </form>
@@ -80,24 +81,23 @@
     </div>
   </main>
 
-  <!-- ==================== MAIN APP SHELL (hidden until login) ==================== -->
+  <!-- ==================== MAIN APP SHELL ==================== -->
   <div class="app-shell hidden" id="appShell">
-    <!-- Left Sidebar -->
     <aside class="sidebar">
       <div class="sidebar-top-label">OPTO MASTER</div>
       <nav class="nav-list" id="navList">
         <button class="nav-item active" data-view="dashboard">
           <span class="nav-ico">⚡</span>
-          <span class="nav-label">Dashboard</span>
+          <span class="nav-label">3D Command Hub</span>
         </button>
         <button class="nav-item" data-view="tweaks">
           <span class="nav-ico">🧬</span>
-          <span class="nav-label">All 2000 Tweaks</span>
-          <span class="nav-count" id="totalCountBadge">2000</span>
+          <span class="nav-label">All 5000 Tweaks</span>
+          <span class="nav-count" id="totalCountBadge">5000</span>
         </button>
         <button class="nav-item" data-view="quick">
           <span class="nav-ico">🚀</span>
-          <span class="nav-label">Quick Boost</span>
+          <span class="nav-label">2X FPS Beast Pack</span>
         </button>
         <button class="nav-item" data-view="logs">
           <span class="nav-ico">📟</span>
@@ -109,38 +109,39 @@
         </button>
       </nav>
 
-      <div class="sidebar-divider">CATEGORIES</div>
+      <div class="sidebar-divider">16 DEEP CATEGORIES</div>
       <div class="cat-list" id="sidebarCats"></div>
 
       <div class="sidebar-footer">
         <div class="applied-meter">
           <div class="applied-meter-head">
             <span>ACTIVE TWEAKS</span>
-            <strong id="sidebarAppliedCount">0 / 2000</strong>
+            <strong id="sidebarAppliedCount">0 / 5000</strong>
           </div>
           <div class="progress-track">
             <div class="progress-fill" id="sidebarProgressFill" style="width:0%"></div>
           </div>
         </div>
+        <button class="btn-secondary-sm" id="exportScriptBtn" style="width:100%">💾 Export Applied .PS1</button>
         <button class="btn-ghost-sm" id="logoutBtn">🔒 Lock App</button>
       </div>
     </aside>
 
-    <!-- Main Content Viewport -->
     <section class="content-area">
       <!-- ===== DASHBOARD VIEW ===== -->
       <div class="view active" id="view-dashboard">
-        <div class="hero-banner tilt-card" data-tilt="5">
+        <div class="hero-banner tilt-card" data-tilt="7">
           <div class="tilt-glare"></div>
           <div class="hero-left">
-            <span class="hero-tag">OPTO MASTER • GOJO LIMITLESS EDITION</span>
-            <h1>Maximum FPS. Zero Lag. 2000 Deep Tweaks.</h1>
-            <p>One-click Windows kernel, GPU, CPU, RAM working-set, network ping, service &amp; gaming registry optimization built by <strong>OPTO MASTER DEV KUMAR</strong>.</p>
+            <span class="hero-tag">OPTO MASTER • v3.0 INFINITE VOID EDITION • 100% REAL</span>
+            <h1>5,000 Deep Real Settings.<br/>Built for Maximum Gaming FPS.</h1>
+            <p>A-to-Z Windows kernel, Per-Game IFEO Priority, GPU HAGS, RAM Purge, Low-Ping QoS DSCP, Services, Scheduled Tasks, Event Logs &amp; Defender Gaming Exclusions — developed by <strong>OPTO MASTER DEV KUMAR</strong>.</p>
             <div class="hero-actions">
-              <button class="btn-limitless" id="heroRamCleanBtn">
-                <span>⚡ CLEAN RAM NOW</span>
+              <button class="btn-limitless pulse-glow-btn" id="heroBeastBtn">
+                <span>🔥 ACTIVATE 2X FPS BEAST STACK</span>
               </button>
-              <button class="btn-secondary" id="heroOpenTweaksBtn">Explore 2000 Settings</button>
+              <button class="btn-secondary" id="heroRamCleanBtn">⚡ Clean RAM</button>
+              <button class="btn-secondary" id="heroOpenTweaksBtn">Browse 5000 Settings</button>
               <button class="btn-yt" id="heroYoutubeBtn">▶ OPTO MASTER YT</button>
             </div>
           </div>
@@ -149,51 +150,82 @@
               <img src="icon.png" alt="GOJO Emblem" class="hero-emblem-3d" />
               <div class="orb-ring r1"></div>
               <div class="orb-ring r2"></div>
+              <div class="orb-ring r3"></div>
             </div>
           </div>
         </div>
 
-        <!-- Live Telemetry Grid -->
+        <!-- 3D Radial Gauges + Live Telemetry -->
         <div class="stats-grid">
-          <div class="stat-card tilt-card" data-tilt="8">
-            <div class="stat-top"><span>MEMORY LOAD</span><span class="stat-chip" id="ramChip">LIVE</span></div>
-            <div class="stat-value" id="statRamVal">--%</div>
-            <div class="stat-sub" id="statRamSub">Detecting system RAM...</div>
-            <div class="progress-track"><div class="progress-fill" id="statRamBar" style="width:42%"></div></div>
+          <div class="stat-card tilt-card gauge-card" data-tilt="10">
+            <div class="tilt-glare"></div>
+            <svg class="radial-gauge" viewBox="0 0 100 100">
+              <circle class="gauge-bg" cx="50" cy="50" r="42"></circle>
+              <circle class="gauge-fg cyan" id="ramGaugeArc" cx="50" cy="50" r="42" stroke-dasharray="263.89" stroke-dashoffset="150"></circle>
+            </svg>
+            <div class="gauge-info">
+              <span class="stat-top-lbl">MEMORY LOAD</span>
+              <div class="stat-value" id="statRamVal">--%</div>
+              <div class="stat-sub" id="statRamSub">Detecting RAM...</div>
+            </div>
           </div>
-          <div class="stat-card tilt-card" data-tilt="8">
-            <div class="stat-top"><span>CPU ARCHITECTURE</span><span class="stat-chip">READY</span></div>
+
+          <div class="stat-card tilt-card gauge-card" data-tilt="10">
+            <div class="tilt-glare"></div>
+            <svg class="radial-gauge" viewBox="0 0 100 100">
+              <circle class="gauge-bg" cx="50" cy="50" r="42"></circle>
+              <circle class="gauge-fg green" id="optGaugeArc" cx="50" cy="50" r="42" stroke-dasharray="263.89" stroke-dashoffset="263.89"></circle>
+            </svg>
+            <div class="gauge-info">
+              <span class="stat-top-lbl">OPTIMIZATION SCORE</span>
+              <div class="stat-value" id="statOptVal">0%</div>
+              <div class="stat-sub" id="statAppliedSub">0 / 5000 real tweaks active</div>
+            </div>
+          </div>
+
+          <div class="stat-card tilt-card" data-tilt="10">
+            <div class="tilt-glare"></div>
+            <div class="stat-top"><span>CPU ENGINE</span><span class="stat-chip">LIVE</span></div>
             <div class="stat-value" id="statCpuCores">-- Threads</div>
             <div class="stat-sub" id="statCpuModel">Detecting processor...</div>
           </div>
-          <div class="stat-card tilt-card" data-tilt="8">
-            <div class="stat-top"><span>OPTIMIZED TWEAKS</span><span class="stat-chip glow">2000</span></div>
-            <div class="stat-value" id="statAppliedVal">0</div>
-            <div class="stat-sub" id="statAppliedSub">Click any setting to activate</div>
-          </div>
-          <div class="stat-card tilt-card" data-tilt="8">
-            <div class="stat-top"><span>SYSTEM UPTIME</span><span class="stat-chip" id="osChip">WIN</span></div>
+
+          <div class="stat-card tilt-card" data-tilt="10">
+            <div class="tilt-glare"></div>
+            <div class="stat-top"><span>REAL COMMANDS</span><span class="stat-chip glow" id="osChip">5000</span></div>
             <div class="stat-value" id="statUptimeVal">-- hrs</div>
-            <div class="stat-sub" id="statHostSub">Host info loading...</div>
+            <div class="stat-sub" id="statHostSub">Zero fake placeholders</div>
           </div>
         </div>
 
-        <!-- Quick Category Launch Grid -->
         <div class="section-head">
-          <h2>Deep Optimization Modules</h2>
-          <span class="muted">Click any module to jump straight to its tweaks</span>
+          <h2>16 Deep Optimization Modules (5,000 Real Settings)</h2>
+          <span class="muted">Click any module to open its real Windows tweaks</span>
         </div>
         <div class="module-grid" id="dashboardModules"></div>
       </div>
 
-      <!-- ===== 2000 TWEAKS VIEW ===== -->
+      <!-- ===== 5000 TWEAKS VIEW ===== -->
       <div class="view" id="view-tweaks">
         <div class="tweaks-toolbar">
           <div class="search-wrap">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
-            <input type="text" id="tweakSearch" placeholder="Search 2000 settings (e.g. Valorant, DNS, RAM, Nagle, Service, HPET)..." />
+            <input type="text" id="tweakSearch" placeholder="Search 5,000 real tweaks (e.g. Valorant, BlueStacks, DNS, HAGS, Task, Service, BCD, Defender)..." />
           </div>
           <select id="filterCat" aria-label="Filter by category"></select>
+          <select id="filterEng" aria-label="Filter by Windows engine">
+            <option value="ALL">All Engines</option>
+            <option value="REG">REG (Registry)</option>
+            <option value="PS">PS (PowerShell)</option>
+            <option value="SC">SC (Services)</option>
+            <option value="POWERCFG">POWERCFG</option>
+            <option value="SCHTASKS">SCHTASKS</option>
+            <option value="NETSH">NETSH</option>
+            <option value="WEVTUTIL">WEVTUTIL</option>
+            <option value="FSUTIL">FSUTIL</option>
+            <option value="BCD">BCDedit</option>
+            <option value="CMD">CMD / DISM</option>
+          </select>
           <select id="filterImpact" aria-label="Filter by impact">
             <option value="ALL">All Impact</option>
             <option value="EXTREME">EXTREME</option>
@@ -207,7 +239,7 @@
             <option value="ADVANCED">ADVANCED</option>
             <option value="EXPERT">EXPERT</option>
           </select>
-          <select id="filterStatus" aria-label="Filter by applied status">
+          <select id="filterStatus" aria-label="Filter by status">
             <option value="ALL">All Status</option>
             <option value="APPLIED">Applied Only</option>
             <option value="OFF">Not Applied</option>
@@ -216,8 +248,8 @@
 
         <div class="tweaks-meta-bar">
           <div class="meta-left">
-            <strong id="resultCountText">Showing 2000 tweaks</strong>
-            <span class="muted" id="pageIndicatorText">Page 1 of 34</span>
+            <strong id="resultCountText">Showing 5000 real tweaks</strong>
+            <span class="muted" id="pageIndicatorText">Page 1 of 105</span>
           </div>
           <div class="meta-actions">
             <button class="btn-secondary-sm" id="applyPageSafeBtn">⚡ Apply Visible SAFE</button>
@@ -234,11 +266,11 @@
         </div>
       </div>
 
-      <!-- ===== QUICK BOOST VIEW ===== -->
+      <!-- ===== QUICK BEAST VIEW ===== -->
       <div class="view" id="view-quick">
         <div class="section-head">
-          <h2>One-Click Extreme Boost Actions</h2>
-          <span class="muted">Instant system utilities powered by GOJO Engine</span>
+          <h2>One-Click 2X FPS Beast Pack &amp; Deep Utilities</h2>
+          <span class="muted">Real Windows commands — zero placeholders</span>
         </div>
         <div class="quick-grid" id="quickGrid"></div>
       </div>
@@ -246,22 +278,25 @@
       <!-- ===== CONSOLE LOGS VIEW ===== -->
       <div class="view" id="view-logs">
         <div class="section-head">
-          <h2>Live Execution Console</h2>
-          <button class="btn-ghost-sm" id="clearLogsBtn">Clear Log</button>
+          <h2>Live Command Execution Console</h2>
+          <div style="display:flex;gap:8px">
+            <button class="btn-secondary-sm" id="exportScriptBtn2">💾 Export Applied .PS1</button>
+            <button class="btn-ghost-sm" id="clearLogsBtn">Clear Log</button>
+          </div>
         </div>
         <div class="terminal-box" id="terminalBox"></div>
       </div>
 
       <!-- ===== ABOUT & YOUTUBE VIEW ===== -->
       <div class="view" id="view-about">
-        <div class="about-card tilt-card" data-tilt="7">
+        <div class="about-card tilt-card" data-tilt="9">
           <div class="tilt-glare"></div>
           <img src="icon.png" alt="GOJO OPTIMIZER" class="about-logo" />
-          <p class="hero-tag">OFFICIAL RELEASE • V2.0 LIMITLESS</p>
+          <p class="hero-tag">OFFICIAL RELEASE • V3.0 INFINITE VOID BEAST</p>
           <h1>GOJO OPTIMIZER</h1>
           <p class="about-dev">developed by <strong>OPTO MASTER DEV KUMAR</strong></p>
           <p class="about-copy">
-            Engineered with <strong>2000 categorized deep PC optimization settings</strong> covering Gaming FPS Boost, RAM Working Set Cleaning, Low-Ping Network Stack Tuning, CPU Core Unparking, GPU Registry Optimization, Windows Services, NVMe/SSD Maintenance, Input Lag Reduction, Privacy Hardening, Audio Latency, and Kernel BCDedit controls.
+            Engineered with <strong>5,000 real, working, inspectable Windows optimization commands</strong> across 16 deep categories — Per-Game IFEO Priority (200 games), FPS &amp; MMCSS, RAM Working Set Trimmers, Network Low-Ping &amp; QoS DSCP, CPU Power Schemes, GPU Registry &amp; Shader Cache, Windows Services, Scheduled Tasks, Process Load Throttle, Storage/SSD TRIM, Input Lag, Privacy, AppX Debloat, Event Logs, Audio Latency &amp; Kernel BCDedit + Defender Gaming Exclusions.
           </p>
           <div class="about-actions">
             <button class="btn-yt large" id="aboutYoutubeBtn">
@@ -271,8 +306,8 @@
             <button class="btn-secondary" id="copyYtBtn">Copy Channel Link</button>
           </div>
           <div class="about-grid">
-            <div class="about-pill"><span>Settings Count</span><strong>2000 Deep Tweaks</strong></div>
-            <div class="about-pill"><span>UI Engine</span><strong>3D Motion Glass + Audio FX</strong></div>
+            <div class="about-pill"><span>Total Real Settings</span><strong>5,000 (0 Fake)</strong></div>
+            <div class="about-pill"><span>UI Engine</span><strong>3D Perspective Grid + Audio FX</strong></div>
             <div class="about-pill"><span>Build Target</span><strong>Windows x64 (.exe)</strong></div>
             <div class="about-pill"><span>Creator</span><strong>OPTO MASTER DEV KUMAR</strong></div>
           </div>
@@ -281,10 +316,30 @@
     </section>
   </div>
 
-  <!-- Toast Stack -->
+  <!-- Real Command Inspector Modal -->
+  <div class="modal-overlay hidden" id="cmdModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="tw-id" id="modalId">GOJO-0001</span>
+          <h3 id="modalTitle">Command Inspector</h3>
+        </div>
+        <button class="tb-btn icon-only" id="closeModalBtn">✕</button>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <label class="modal-lbl">APPLY COMMAND (<span id="modalEng">REG</span>)</label>
+      <pre class="modal-code" id="modalCmd"></pre>
+      <label class="modal-lbl">REVERT COMMAND</label>
+      <pre class="modal-code revert" id="modalRev"></pre>
+      <div class="modal-actions">
+        <button class="btn-secondary-sm" id="copyCmdBtn">📋 Copy Apply Command</button>
+        <button class="btn-limitless" id="modalApplyBtn" style="height:36px"><span>⚡ Execute Now</span></button>
+      </div>
+    </div>
+  </div>
+
   <div class="toast-stack" id="toastStack" aria-live="polite"></div>
 
-  <!-- Scripts -->
   <script src="js/tweaks_data.js"></script>
   <script src="js/sound.js"></script>
   <script src="js/app.js"></script>

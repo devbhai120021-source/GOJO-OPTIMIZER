@@ -1,7 +1,7 @@
 {
   "name": "gojo-optimizer",
-  "version": "2.0.0",
-  "description": "GOJO OPTIMIZER — Ultimate 2000-Tweak PC Performance, RAM Clean, Network & Gaming FPS Booster by OPTO MASTER DEV KUMAR",
+  "version": "3.0.0",
+  "description": "GOJO OPTIMIZER v3.0 — 5,000 REAL Working Deep PC Performance, RAM Clean, Network & Gaming FPS Booster by OPTO MASTER DEV KUMAR",
   "main": "main.js",
   "author": "OPTO MASTER DEV KUMAR",
   "license": "MIT",
@@ -39,12 +39,12 @@
       ]
     },
     "portable": {
-      "artifactName": "GOJO-OPTIMIZER-v2.0-Portable.exe"
+      "artifactName": "GOJO-OPTIMIZER-v3.0-Portable.exe"
     },
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "artifactName": "GOJO-OPTIMIZER-v2.0-Setup.exe",
+      "artifactName": "GOJO-OPTIMIZER-v3.0-Setup.exe",
       "installerIcon": "assets/icon.ico",
       "uninstallerIcon": "assets/icon.ico",
       "shortcutName": "GOJO OPTIMIZER"
